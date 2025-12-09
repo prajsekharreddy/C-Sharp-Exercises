@@ -3,6 +3,8 @@ public class Exercise1
 {
     public static void Main()
     {
-        system.console.writeline("Hello");
+        System.Console.WriteLine("Hello");
+
+        System.Console.WriteLine("Sekhar");
     }
 }
